@@ -1,6 +1,5 @@
-Welcome to the Team-15 wiki!
-## PERTINENT DOCUMENT
-EXISTING SOLUTIONS TO THE PROBLEM
+# PERTINENT DOCUMENT
+## EXISTING SOLUTIONS TO THE PROBLEM
  
 1.There are solutions to help people and the customers. One is the CONSIS.E robot by Willach Pharmacy Solutions. It is in Broderick’s Chemist in Cork (Ireland). CONSIS.E robot system offer a tailor-made and highly efficient automation concept for the pharmacy. It saves the time. CONSIS.E considerably increases the efficiency processes where the dispensing path is shortest, is capable of fully automated labelling, works with two robotic arms, automatically stocks medicines.[1]
 
@@ -25,4 +24,7 @@ Fig 2. The Rowa Vmax, Automated Pharmacy Robot[2]
 1.  In India because of economy and market there is no scope for such robots.So it is not used in India.
 2.	Australia, New-Zealand, Ireland are using these machines as it helps in pharmacy people, their customers and saves their time.
 3.	In foreign Countries robots are available in market and online stores and they need to be installed in the pharmacy
-## Table 1 Information Collected By Various Sources         
+## Table 1 Information Collected By Various Sources 
+
+|Sl.No.|      
+|---|
