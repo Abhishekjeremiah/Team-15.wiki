@@ -33,6 +33,9 @@ https://youtu.be/hE7w3jHfP4|
 |2.|Voltage Regulator Treads and Tracks	|Keeps the voltage constant and helps device to move|https://youtu.be/xz-q6xCof4U
 https://www.bridgestoneindustrial.com/connectors-in-medical-robotics/
 https://youtu.be/aWDAG3fz-ec|
+|3.|Connectors and Cables Bearings |Connects to Other systems and helps to reduce friction|	https://www.connectorsupplier.com/connectors-in-medical-robotics/
+https://youtu,be/aWDAG3fz-ec|
+
 
 
 
