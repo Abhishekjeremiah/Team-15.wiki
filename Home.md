@@ -40,6 +40,14 @@ https://www.robotshop.com/blog/en/what-wheels-should-my robot-use-3654|
 ## Cost Estimation. 
 The Cost of the above mentioned products is not available in any local sites, journals, books and local shops the cost depends on size of the shop, and installation method.
 ## LIST OF COMPONENTS AND SUB COMPONENTS:
+1.	Bearings
+2.	Gear Motors
+3.	Hardware
+4.	Wheels and Tracks
+5.	Threads and Tracks
+6.	Sensors
+7.	Connectors and Cables
+8.	Voltage Regulators
 
 
 
