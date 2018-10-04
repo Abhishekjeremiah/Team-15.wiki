@@ -71,6 +71,6 @@ The Cost of the above mentioned products is not available in any local sites, jo
 [15]https://www.swislog.com/en-qb/healthcare/products/medication-management/pillpick
 [16]https://www.scriptpro.com/Products/Robotic-Prescription-Dispensing-Systems/
 
-
+### PATENTS:
 
 
