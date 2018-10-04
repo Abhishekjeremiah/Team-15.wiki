@@ -7,7 +7,4 @@ EXISTING SOLUTIONS TO THE PROBLEM
 
 
 
-
-
-
-![](![](http://img.medicalexpo.com/images_me/photo-mg/100942-9165403.jpg))
+![](http://img.medicalexpo.com/images_me/photo-mg/100942-9165403.jpg)
