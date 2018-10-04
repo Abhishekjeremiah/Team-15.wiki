@@ -35,6 +35,9 @@ https://www.bridgestoneindustrial.com/connectors-in-medical-robotics/
 https://youtu.be/aWDAG3fz-ec|
 |3.|Connectors and Cables Bearings |Connects to Other systems and helps to reduce friction|	https://www.connectorsupplier.com/connectors-in-medical-robotics/
 https://youtu,be/aWDAG3fz-ec|
+|4.|Control Systems Wheels and Shafts  |Controls the System and controls the device movement|	https://youtu.be/52_vC8xtSU
+https://www.robotshop.com/blog/en/what-wheels-should-my robot-use-3654|
+
 
 
 
