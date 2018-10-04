@@ -8,3 +8,5 @@ EXISTING SOLUTIONS TO THE PROBLEM
 
 
 ![](http://img.medicalexpo.com/images_me/photo-mg/100942-9165403.jpg)
+
+Fig 1. Pharmacy Automated Dispensing Cabinet CONSIS.E Robot[1]
