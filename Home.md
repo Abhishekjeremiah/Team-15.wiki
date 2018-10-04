@@ -27,7 +27,7 @@ Fig 2. The Rowa Vmax, Automated Pharmacy Robot[2]
 ## Table 1 Information Collected By Various Sources
 |Sl.No.|Components or Parts used|Mechanism/working Principal Identified|	Links|
 |---|---|---|---|		
-|1.|Sensors/electronics|Motors/mechanical|Sensing and drives the device|https://new.abb.com/abb-ability/manufacturing/smart-sensors
+|1.|Sensors/electronics Motors/mechanical|Sensing and drives the device|https://new.abb.com/abb-ability/manufacturing/smart-sensors
 https://youtu.be/hE7w3jHfP4|
 |---|---|---|---|---|
 |2.|Voltage Regulator|Treads and Tracks	|Keeps the voltage constant and helps device to move|https://youtu.be/xz-q6xCof4U
