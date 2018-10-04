@@ -24,25 +24,15 @@ Fig 2. The Rowa Vmax, Automated Pharmacy Robot[2]
 1.  In India because of economy and market there is no scope for such robots.So it is not used in India.
 2.	Australia, New-Zealand, Ireland are using these machines as it helps in pharmacy people, their customers and saves their time.
 3.	In foreign Countries robots are available in market and online stores and they need to be installed in the pharmacy
-## Table 1 Information Collected By Various Sources 
-
-|Sl.No.|Components or Parts used|Mechanism/working Principal Identified|Links |      
-|---|---|---|---|
-
+## Table 1 Information Collected By Various Sources
 |Sl.No.|Components or Parts used|Mechanism/working Principal Identified|	Links|
-|---|---|---|---|
-	|Electronics	Mechanical		
-1.		Sensors	Motors	Sensing and drives the device	https://new.abb.com/abb-ability/manufacturing/smart-sensors
-https://youtu.be/hE7w3jHfP4
-
-2.		Voltage Regulator	Treads and Tracks	Keeps the voltage constant and helps device to move	https://youtu.be/xz-q6xCof4U
+|---|---|---|---|		
+|1.|Sensors/electronics|Motors/mechanical|Sensing and drives the device|https://new.abb.com/abb-ability/manufacturing/smart-sensors
+https://youtu.be/hE7w3jHfP4|
+|---|---|---|---|---|
+|2.|Voltage Regulator|Treads and Tracks	|Keeps the voltage constant and helps device to move|https://youtu.be/xz-q6xCof4U
 https://www.bridgestoneindustrial.com/connectors-in-medical-robotics/
-https://youtu.be/aWDAG3fz-ec
+https://youtu.be/aWDAG3fz-ec|
 
 
-3.		Connectors and Cables	Bearings	Connects to Other systems and helps to reduce friction	https://www.connectorsupplier.com/connectors-in-medical-robotics/
-https://youtu,be/aWDAG3fz-ec
-
-4.		Control Systems	Wheels and Shafts  	Controls the System and controls the device movement	https://youtu.be/52_vC8xtSU
-https://www.robotshop.com/blog/en/what-wheels-should-my robot-use-3654
 
