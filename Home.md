@@ -39,6 +39,7 @@ https://youtu,be/aWDAG3fz-ec|
 https://www.robotshop.com/blog/en/what-wheels-should-my robot-use-3654|
 ## Cost Estimation. 
 The Cost of the above mentioned products is not available in any local sites, journals, books and local shops the cost depends on size of the shop, and installation method.
+## LIST OF COMPONENTS AND SUB COMPONENTS:
 
 
 
