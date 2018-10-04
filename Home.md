@@ -22,4 +22,7 @@ Fig 1. Pharmacy Automated Dispensing Cabinet CONSIS.E Robot[1]
 Fig 2. The Rowa Vmax, Automated Pharmacy Robot[2]
 
    # OBSERVATIONS
-1.In India because of economy and market there is no scope for such robots.So it is not used in India.         
+1.      In India because of economy and market there is no scope for such robots.So it is not used in India.
+2.	Australia, New-Zealand, Ireland are using these machines as it helps in pharmacy people, their customers and saves their time.
+3.	In foreign Countries robots are available in market and online stores and they need to be installed in the pharmacy
+         
