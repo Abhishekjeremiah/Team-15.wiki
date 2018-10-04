@@ -21,4 +21,5 @@ Fig 1. Pharmacy Automated Dispensing Cabinet CONSIS.E Robot[1]
 
 Fig 2. The Rowa Vmax, Automated Pharmacy Robot[2]
 
-   # OBSERVATIONS         
+   # OBSERVATIONS
+1.In India because of economy and market there is no scope for such robots.So it is not used in India.         
