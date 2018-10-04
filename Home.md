@@ -30,7 +30,7 @@ Fig 2. The Rowa Vmax, Automated Pharmacy Robot[2]
 |1.|Sensors/electronics Motors/mechanical|Sensing and drives the device|https://new.abb.com/abb-ability/manufacturing/smart-sensors
 https://youtu.be/hE7w3jHfP4|
 |---|---|---|---|---|
-|2.|Voltage Regulator|Treads and Tracks	|Keeps the voltage constant and helps device to move|https://youtu.be/xz-q6xCof4U
+|2.|Voltage Regulator Treads and Tracks	|Keeps the voltage constant and helps device to move|https://youtu.be/xz-q6xCof4U
 https://www.bridgestoneindustrial.com/connectors-in-medical-robotics/
 https://youtu.be/aWDAG3fz-ec|
 
