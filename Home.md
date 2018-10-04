@@ -1,4 +1,4 @@
-Welcome to the Team-15 wiki!
+![](http://img.medicalexpo.com/images_me/photo-mg/100942-9165403.jpg)Welcome to the Team-15 wiki!
 ## PERTINENT DOCUMENT
 EXISTING SOLUTIONS TO THE PROBLEM
  
