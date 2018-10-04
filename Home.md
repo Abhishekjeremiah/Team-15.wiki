@@ -48,6 +48,9 @@ The Cost of the above mentioned products is not available in any local sites, jo
 6.	Sensors
 7.	Connectors and Cables
 8.	Voltage Regulators
+9.	Control Systems
+10.	Encoders and Accessories
+11.	Batteries
 
 
 
